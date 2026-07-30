@@ -15,8 +15,8 @@
       .from(".hero h1", {y:36, opacity:0, duration:.8}, "-=.4")
       .from(".hero p.lead", {y:24, opacity:0, duration:.7}, "-=.5")
       .from(".hero-cta .btn", {y:20, opacity:0, duration:.6, stagger:.12}, "-=.4")
-      .from(".hero-stats .stat", {y:20, opacity:0, duration:.6, stagger:.1}, "-=.3")
-      .from(".hero-art .glass-card, .hero-art .orbit-ring", {scale:.85, opacity:0, duration:.9, stagger:.08}, "-=.9");
+      .from(".hero-stats .stat", {y:20, opacity:0, duration:.6, stagger:.1}, "-=.3");
+     // .from(".hero-art .glass-card, .hero-art .orbit-ring", {scale:.85, opacity:0, duration:.9, stagger:.08}, "-=.9");
 
     /* Floating icons continuous motion */
     gsap.utils.toArray(".float-icon").forEach(function(el, i){
